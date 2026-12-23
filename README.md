@@ -1,12 +1,7 @@
-# AMIS Công việc cho doanh nghiệp xây dựng
+# Giải pháp AMIS Công việc
 
-Trang tĩnh, không cần cài đặt. Mở `index.html` là xem được.
+Trang tĩnh chạy trên GitHub Pages. Sửa `index.html` hoặc ảnh trong `img` rồi đẩy lên nhánh `main`, trang tự cập nhật sau khoảng một phút.
 
-## Đưa lên GitHub Pages
-1. Tạo repository mới, tải `index.html` và thư mục `img` lên nhánh `main`.
-2. Vào Settings > Pages, chọn Deploy from a branch, nhánh `main`, thư mục `/ (root)`, rồi Save.
-
-## Sửa nhanh trong `index.html`
-- `S`: 9 bước, người giữ, số ngày hạn, checklist.
+- `S`: 9 bước, người giữ, số ngày hạn, checklist của bảng hợp đồng.
 - `D0`: hợp đồng mẫu trên bảng.
 - Thay ảnh màn hình: ghi đè tệp cùng tên trong `img`.
