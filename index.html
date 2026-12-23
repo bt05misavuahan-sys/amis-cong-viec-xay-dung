@@ -97,19 +97,32 @@ dialog{color-scheme:light;color:#1d2733;background:#fff;border:0;border-radius:1
 
 <style>
 .scr{margin:44px 0 0}.scr img{width:100%;border-radius:10px;border:1px solid var(--line);box-shadow:0 10px 34px #0b3d3522}.scr figcaption{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:4px 32px;margin-bottom:16px;align-items:baseline}.scr h3{font-size:21px}.scr p{color:var(--mut)}
-.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}.pair figcaption{grid-template-columns:minmax(0,1fr);min-height:66px;align-content:start}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}.pair figcaption{grid-template-columns:minmax(0,1fr);min-height:60px;align-content:start}
 .ph{background:var(--soft);border-radius:10px;padding:36px 16px;display:flex;justify-content:center;gap:clamp(16px,5vw,64px)}.ph img{width:min(300px,46%);border-radius:16px}
 @media(max-width:760px){.pair,.scr figcaption{grid-template-columns:minmax(0,1fr)}.pair figcaption{min-height:0}}
 </style>
+<style>
+#man-hinh .app{margin-top:0;border:1px solid #d3dbe2;box-shadow:0 10px 34px #0b3d3522}#man-hinh .board{height:auto;min-height:330px}#man-hinh .bar strong{margin:0}.bar .v{color:#53616e;margin-right:auto;border-left:1px solid #d3dbe2;padding-left:14px}
+.card.s{cursor:default}.card.s:hover{border-color:#dfe5ea}.card i.ok{background:#dff5e5;color:#1c7038}.card i.w{background:#e3effc;color:#1b5fa8}.card.dn b{text-decoration:line-through;color:#657482}.card small{display:block;color:#53616e;font-size:13px;margin-top:6px}.tag.h{background:#fde0e4;color:#a3243b}.tag+.tag{margin-left:5px}
+.gt{background:#fff;overflow-x:auto}.gi{min-width:960px;position:relative}.gr{display:grid;grid-template-columns:34px 262px 68px 72px 82px minmax(0,1fr);height:38px;border-bottom:1px solid #e6ebef;align-items:center}.gr>*{padding:0 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.gr.hd{height:42px;color:#53616e;font-size:13px}.gr.p{font-weight:600}.gr .tl{position:relative;height:100%;padding:0;overflow:visible;border-left:1px solid #d3dbe2}
+.tl u{position:absolute;top:0;bottom:0;border-left:1px solid #edf1f4;text-decoration:none;font-size:13px;padding:11px 0 0 4px}.tl u.now{border-left:2px solid #e5484d;z-index:2}.br{position:absolute;top:10px;height:18px;border-radius:4px;overflow:hidden;font-size:12px;line-height:18px;color:#0c1620}.br i{position:absolute;inset:0 auto 0 0}.br b{position:relative;padding-left:6px;font-weight:600}.gr.p .br{border-top:4px solid #22313e;border-radius:2px;line-height:14px}
+.lk{position:absolute;z-index:1;border:solid #5a88b8;border-width:0 0 1.5px 1.5px;pointer-events:none}.lg{display:flex;flex-wrap:wrap;gap:6px 20px;padding:12px 16px;background:#fff;font-size:13px}.lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.dt{background:#fff;padding:0 0 18px}.dt .db{padding:16px 18px 0}.dt h4{margin:0;font-size:19px;line-height:1.35}.dt .two{margin:14px 0}.sb{list-style:none;margin:6px 0 16px;padding:0}.sb label{display:flex;gap:10px;align-items:center;min-height:44px;border-bottom:1px solid #edf1f4;cursor:pointer}.sb input{width:20px;height:20px;accent-color:#2a8a4b;flex:none}.sb span{flex:1}.sb em{font-style:normal;color:#53616e;font-size:13px}
+.cm{display:flex;gap:6px;margin-top:10px}.cm .who{flex:none}.cm div{background:#f1f4f7;border-radius:8px;padding:8px 12px}.cm small{color:#53616e;display:block;font-size:13px}.rq{background:#eaf3fd;padding:14px 18px;border-bottom:1px solid #d5e4f4}.rq p{margin:4px 0 12px}.fl{color:#1267b5;margin:0 14px 0 0;display:inline-block}
+@media(max-width:760px){.gi{min-width:640px}.gr{grid-template-columns:26px 200px minmax(0,1fr)}.gr>:nth-child(n+3):nth-child(-n+5){display:none}}
+.src{margin-top:52px;padding-top:28px;border-top:1px solid var(--line)}
+</style>
 <section class="band" id="man-hinh"><div class="in">
 <h2>Giao diện phần mềm AMIS Công việc</h2>
-<div id="scr"></div>
-<p class="sub" style="font-size:14px;margin-top:32px">Dữ liệu trong ảnh là dữ liệu demo của MISA. Phiên bản đang phát hành có thể khác về bố cục.</p>
+<p class="sub">Ví dụ theo một công trình đường nội bộ đang thi công. Bốn màn hình đầu dựng theo bố cục AMIS Công việc, số liệu là dữ liệu mẫu.</p>
+<div id="biz"></div>
+<div class="src"><h3 style="font-size:23px">Ảnh chụp từ phần mềm</h3><div id="scr"></div></div>
+<p class="sub" style="font-size:14px;margin-top:32px">Dữ liệu trong ảnh chụp là dữ liệu demo của MISA. Phiên bản đang phát hành có thể khác về bố cục.</p>
 </div></section>
 
 <script>{
 const $=i=>document.getElementById(i);
-const P={KD:['Giám đốc kinh doanh','#7a55c7'],KT:['Kế toán','#1f78cf'],TC:['Giám đốc thi công','#b85a12'],QS:['QS','#0b7f6b']};
+const P={KD:['Giám đốc kinh doanh','#7a55c7'],KT:['Kế toán','#1f78cf'],TC:['Giám đốc thi công','#b85a12'],QS:['QS','#0b7f6b'],VT:['Vật tư','#a8326b'],GD:['Giám đốc','#33424f']};
 const av=k=>`<span class="who" style="background:${P[k][1]}">${k}</span>`;
 const S=[
 ['Nhận hợp đồng','KD',2,'Tạo công việc, đính kèm hợp đồng nháp, ghi giá trị và điều khoản chính.',['Đính kèm hợp đồng nháp','Ghi giá trị và tiến độ','Ghi điều khoản thanh toán']],
@@ -164,14 +177,29 @@ $('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
 $('vb').onclick=()=>{view='b';draw()};$('vl').onclick=()=>{view='l';draw()};
 const reset=()=>{D=D0.map(x=>({...x}));draw()};$('rs').onclick=()=>{reset();$('say').textContent='Đã đặt lại dữ liệu mẫu.'};reset();
 const I=(f,a,w,h)=>`<img src="img/${f}.webp" alt="${a}" width="${w}" height="${h}">`,C=(h,p,b,k='')=>`<figure class="scr ${k}"><figcaption><h3>${h}</h3><p>${p}</p></figcaption>${b}</figure>`;
+const dm=o=>day(o).slice(0,5),CT='Đường nội bộ khu Đông';
+const bar=(v,n=CT)=>`<div class="bar"><strong>${n}</strong><span class="v">${v}</span></div>`;
+// Bảng: [tên, người giữ, hạn, nhãn, ghi chú, kiểu]
+const B=[['Chuẩn bị','#1f78cf',[['Đắp nền K98','TC',12,['Nền đường'],'Chờ xong K95'],['Tập kết cấp phối đá dăm','VT',10,['Vật tư'],'Đặt trước 1.150 m³'],['Đặt lịch trạm trộn bê tông nhựa','VT',18,['Vật tư'],'']]],
+['Đang thi công','#7a55c7',[['Đắp nền K95','TC',-1,['Khẩn cấp','Nền đường'],'Hoàn thành 80%, việc con 4/5','l'],['Gia hạn bảo lãnh thực hiện HĐ','KT',7,['Bảo lãnh'],'Bảo lãnh còn 21 ngày']]],
+['Chờ duyệt','#b85a12',[['Nghiệm thu K95 lớp 1 đến 4','TC',1,['Nghiệm thu'],'2 tệp đính kèm','w'],['Hồ sơ thanh toán đợt 2','QS',3,['Thanh toán'],'Khối lượng đào khuôn đường','w']]],
+['Đã hoàn thành','#2a8a4b',[['Nhận mặt bằng, mốc cao độ','TC',-28,[],'','d'],['Huy động máy đào, máy ủi, xe lu','TC',-24,['Thiết bị'],'','d'],['Bóc hữu cơ, đào khuôn đường','TC',-8,['Nền đường'],'','d']]]];
+const mB=bar('Bảng')+'<div class="board" tabindex="0" aria-label="Bảng công việc của công trình">'+B.map(c=>`<div class="col" style="flex:1 0 224px"><h4 style="background:${c[1]}"><span>${c[0]}</span><span>${c[2].length}</span></h4>${c[2].map(x=>`<div class="card s${x[5]=='d'?' dn':''}">${x[5]=='l'?`<i>Trễ ${-x[2]} ngày</i>`:x[5]=='w'?'<i class="w">Chờ duyệt</i>':x[5]=='d'?'<i class="ok">Hoàn thành</i>':''}<span><b>${x[0]}</b>${av(x[1])}${x[5]=='d'?'Xong ':'Hạn '}${dm(x[2])}${x[4]?`<small>${x[4]}</small>`:'<br>'}${x[3].map(g=>`<em class="tag${g=='Khẩn cấp'?' h':''}" style="font-style:normal">${g}</em>`).join('')}</span></div>`).join('')}</div>`).join('')+'</div>';
+// Gantt: [tên, cấp, bắt đầu, kết thúc, %, phụ thuộc dòng]; dòng cha tự tính từ dòng con
+const G=[[CT,0],['Chuẩn bị mặt bằng',1],['Nhận mặt bằng, mốc cao độ',2,-30,-28,100],['Huy động máy đào, máy ủi, xe lu',2,-27,-24,100,3],['Thi công nền đường',1],['Bóc hữu cơ, đào khuôn đường',2,-23,-8,100,4],['Đắp nền K95',2,-7,-1,80,6],['Đắp nền K98',2,0,12,0,7],['Thi công mặt đường',1],['Rải cấp phối đá dăm',2,13,22,0,8],['Thảm bê tông nhựa',2,23,30,0,10],['Nghiệm thu hoàn thành',1,31,38,0,11]];
+G.forEach((g,i)=>{if(g.length>2)return;const k=[];for(let j=i+1;j<G.length&&G[j][1]>g[1];j++)if(G[j].length>2&&!G[j].p)k.push(G[j]);const w=k.map(x=>x[3]-x[2]+1);g[2]=Math.min(...k.map(x=>x[2]));g[3]=Math.max(...k.map(x=>x[3]));g[4]=Math.round(k.reduce((s,x,n)=>s+x[4]*w[n],0)/w.reduce((s,x)=>s+x,0));g.p=1});
+const g0=-32,g1=52,X=d=>(d-g0)/(g1-g0)*100,wk=[-28,-14,0,14,28,42],cl=g=>g[4]==100?['#bfe9cb','#5cc77d']:g[3]<0?['#ffd0d0','#ff8585']:g[2]<=0&&g[3]<=3?['#ffe3b0','#ffc25c']:['#c9e0f8','#7db5ee'];
+const mG=bar('Sơ đồ Gantt')+'<div class="gt" tabindex="0" aria-label="Sơ đồ Gantt của công trình"><div class="gi"><div class="gr hd"><span></span><span>Công việc</span><span>Bắt đầu</span><span>Kết thúc</span><span>Sau dòng</span><div class="tl">'+wk.map(d=>`<u class="${d?'':'now'}" style="left:${X(d)}%">${d?dm(d):'Hôm nay'}</u>`).join('')+'</div></div>'+G.map((g,i)=>{const c=cl(g),q=g[5]&&G[g[5]-1],n=q&&i+1-g[5];return `<div class="gr${g.p?' p':''}"><span>${i+1}</span><span style="padding-left:${8+g[1]*16}px">${g[0]}</span><span>${dm(g[2])}</span><span>${dm(g[3])}</span><span>${g[5]||''}</span><div class="tl">${wk.map(d=>`<u class="${d?'':'now'}" style="left:${X(d)}%"></u>`).join('')}${q?`<div class="lk" style="left:${X(q[3]+1)}%;width:${Math.max(X(g[2])-X(q[3]+1),.5)}%;top:${-(n*38)+28}px;height:${n*38-9}px"></div>`:''}<div class="br" style="left:${X(g[2])}%;width:${X(g[3]+1)-X(g[2])}%;background:${c[0]}"><i style="width:${g[4]}%;background:${c[1]}"></i><b>${g[3]-g[2]>5?g[4]+'%':''}</b></div></div></div>`}).join('')+'</div></div><div class="lg"><span><i style="background:#5cc77d"></i>Hoàn thành</span><span><i style="background:#ff8585"></i>Quá hạn</span><span><i style="background:#7db5ee"></i>Chưa hoàn thành</span></div>';
+const f2=l=>'<div class="two">'+l.map(x=>`<div><small>${x[0]}</small>${x[1]}</div>`).join('')+'</div>',cm=(k,d,s)=>`<div class="cm">${av(k)}<div><small>${P[k][0]}, ${dm(d)}</small>${s}</div></div>`;
+const sub=[['Đắp, lu lèn lớp 1 và 2',-6,1],['Đắp, lu lèn lớp 3 và 4',-4,1],['Thí nghiệm độ chặt lớp 1 đến 4',-3,1],['Dọn bùn, xử lý đoạn yếu',-2,1],['Đắp, lu lèn lớp 5',-1,0]];
+const mD=`<div class="dt"><div class="dh"><span id="pt"></span><div class="pg"><i id="pb"></i></div></div><div class="db"><h4>Đắp nền K95</h4>${f2([['Công trình',CT],['Trạng thái','Đang thi công'],['Người thực hiện',av('TC')+P.TC[0]],['Hạn hoàn thành',`<span class="late">${day(-1)}, trễ 1 ngày</span>`],['Khối lượng thiết kế','6.200 m³'],['Máy huy động','1 máy ủi, 2 lu rung']])}<strong>Công việc con</strong><ul class="sb">${sub.map((s,i)=>`<li><label for="sb${i}"><input type="checkbox" id="sb${i}"${s[2]?' checked':''}><span>${s[0]}</span><em>${dm(s[1])}</em></label></li>`).join('')}</ul><strong>Bình luận</strong>${cm('TC',-1,'Mưa hai ngày nên lớp 5 chậm. Xin lùi hạn 3 ngày.')}${cm('GD',0,'Đồng ý. Điều thêm một xe lu để kịp vào K98.')}</div></div>`;
+const mA=`<div class="dt"><div class="rq"><strong id="as">Chờ kế toán phê duyệt</strong><p>Nhờ kế toán kiểm tra điều khoản thanh toán và bảo lãnh trước khi ký.</p><p><span class="fl">Hop dong nhap.docx</span><span class="fl">Phu luc thanh toan.xlsx</span></p><div class="act"><button class="go" id="ay">Phê duyệt</button><button class="no" id="an">Từ chối</button></div></div><div class="db"><h4>Kiểm tra hợp đồng Nhà xưởng A2 KCN Bình Minh</h4>${f2([['Người gửi duyệt',av('KD')+P.KD[0]],['Người duyệt',av('KT')+P.KT[0]],['Giá trị hợp đồng','42 tỷ'],['Hạn duyệt',`<span class="late">${day(-3)}, trễ 3 ngày</span>`],['Tạm ứng','20%, tương đương 8,4 tỷ'],['Bảo lãnh yêu cầu','Tạm ứng và thực hiện hợp đồng'],['Giữ lại bảo hành','5%, tương đương 2,1 tỷ'],['Bước kế tiếp','Chốt và ký']])}<strong>Bình luận</strong>${cm('KT',-4,'Phụ lục chưa ghi thời hạn trả tiền sau nghiệm thu. Bổ sung giúp.')}${cm('KD',-3,'Đã bổ sung 15 ngày kể từ ngày ký biên bản nghiệm thu.')}</div></div>`;
+const M=x=>`<div class="app">${x}</div>`;
+$('biz').innerHTML=C('Bảng công việc','Mọi hạng mục của công trình nằm trên một bảng. Việc trễ hiện màu đỏ.',M(mB))+C('Sơ đồ Gantt','K98, cấp phối và thảm nhựa đều phải chờ K95. Trễ một việc là biết ngay việc nào bị ảnh hưởng.',M(mG))+'<div class="pair">'+C('Chi tiết công việc','Tích việc con thì tiến độ tự tính lại.',M(mD))+C('Phê duyệt','Kế toán kiểm tra hợp đồng ngay trong công việc.',M(mA))+'</div>';
+const pg=()=>{const n=sub.filter((s,i)=>$('sb'+i).checked).length/sub.length*100;$('pt').textContent=`Hoàn thành ${n}%`;$('pb').style.width=n+'%'};sub.forEach((s,i)=>$('sb'+i).onchange=pg);pg();
+$('ay').onclick=()=>$('as').textContent='Đã phê duyệt, chuyển sang Chốt và ký';$('an').onclick=()=>$('as').textContent='Đã từ chối, trả lại Giám đốc kinh doanh';
 $('scr').innerHTML=
 C('Tổng quan','Mở phần mềm là thấy việc quá hạn, đến hạn và đang chờ tôi duyệt.',I('tong-quan','Màn hình Tổng quan',1366,768))+
-C('Bảng công việc','Mỗi cột là một giai đoạn. Kéo thẻ sang cột kế tiếp khi xong bước.',I('bang','Dự án dạng Bảng với các cột Việc mới, Đang thực hiện, Đã hoàn thành',1366,768))+
-C('Sơ đồ Gantt','Tiến độ từng hạng mục trên trục thời gian, có việc phụ thuộc. Màu đỏ là quá hạn.',I('gantt','Sơ đồ Gantt của dự án',1366,768))+
-'<div class="pair">'+
-C('Chi tiết công việc','Người thực hiện, hạn, việc con và trao đổi nằm chung một chỗ.',I('chi-tiet','Chi tiết công việc có công việc con và bình luận',1686,1312))+
-C('Phê duyệt','Người duyệt xem tệp đính kèm rồi bấm Phê duyệt hoặc Từ chối.',`<div style="height:0;padding-bottom:77.8%;overflow:hidden;position:relative;border-radius:10px;border:1px solid var(--line)"><img style="position:absolute;inset:0 0 auto;border:0;box-shadow:none" src="img/phe-duyet.webp" alt="Yêu cầu phê duyệt trong chi tiết công việc" width="721" height="947"></div>`)+
-'</div>'+
 C('Báo cáo nhiều dự án','So sánh tình hình thực hiện và tỷ lệ hoàn thành giữa các dự án.',I('bao-cao-phong-ban','Báo cáo tình hình thực hiện công việc của nhiều dự án',1366,852))+
 C('Báo cáo một dự án','Khối lượng việc theo thời gian, theo từng nhân viên và phân bổ nguồn lực.',I('bao-cao','Báo cáo chi tiết của một dự án',1366,922))+
 C('Ứng dụng điện thoại','Ở công trường vẫn xem việc cần làm, tiến độ và cập nhật ngay.','<div class="ph">'+I('mobile','Việc cần làm hôm nay trên điện thoại',481,932)+I('mobile-du-an','Danh sách công việc của dự án trên điện thoại',467,932)+'</div>');
